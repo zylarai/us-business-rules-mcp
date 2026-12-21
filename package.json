@@ -1,16 +1,44 @@
 {
   "name": "us-business-rules-mcp",
   "version": "1.0.0",
+  "mcpName": "io.github.zylarai/us-business-rules-mcp",
   "description": "MCP server: US state rules for starting a small business (LLC fees, seller's permits, cottage food, workers' comp, workplace posters), with official sources.",
   "type": "module",
-  "bin": { "us-business-rules-mcp": "server.mjs" },
+  "bin": {
+    "us-business-rules-mcp": "server.mjs"
+  },
   "main": "server.mjs",
-  "files": ["server.mjs", "data/", "skill/", "README.md", "LICENSE", "DATA-LICENSE.md"],
-  "scripts": { "start": "node server.mjs", "test": "node test.mjs" },
-  "engines": { "node": ">=18" },
-  "keywords": ["mcp", "model-context-protocol", "small-business", "llc", "sales-tax", "cottage-food", "workers-compensation", "us-states", "open-data"],
+  "files": [
+    "server.mjs",
+    "data/",
+    "skill/",
+    "README.md",
+    "LICENSE",
+    "DATA-LICENSE.md"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "small-business",
+    "llc",
+    "sales-tax",
+    "cottage-food",
+    "workers-compensation",
+    "us-states",
+    "open-data"
+  ],
   "homepage": "https://github.com/zylarai/us-business-rules-mcp",
-  "repository": { "type": "git", "url": "https://github.com/zylarai/us-business-rules-mcp.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zylarai/us-business-rules-mcp.git"
+  },
   "author": "Zylar (https://zylarai.com)",
   "license": "MIT"
 }

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zylarai/us-business-rules-mcp",
+  "title": "US Business Rules",
+  "description": "State rules for starting a US small business: LLC fees, permits, cottage food, workers' comp",
+  "repository": {
+    "url": "https://github.com/zylarai/us-business-rules-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://zylarai.github.io/",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "us-business-rules-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

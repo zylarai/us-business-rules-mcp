@@ -73,11 +73,11 @@ Five open datasets, each checked against official state pages (secretary of stat
 
 | Dataset | Records | DOI |
 | --- | --- | --- |
-| [US state LLC fees](https://github.com/zylarai/us-state-llc-fees) | 51 | see repo |
+| [US state LLC fees](https://github.com/zylarai/us-state-llc-fees) | 51 | [10.5281/zenodo.24404984](https://doi.org/10.5281/zenodo.24404984) |
 | [Seller's permits and state business licenses](https://github.com/zylarai/us-state-selling-permits) | 51 | [10.5281/zenodo.24483920](https://doi.org/10.5281/zenodo.24483920) |
-| [Cottage food laws](https://github.com/zylarai/us-state-cottage-food-laws) | 69 programs | see repo |
+| [Cottage food laws](https://github.com/zylarai/us-state-cottage-food-laws) | 69 programs | [10.5281/zenodo.24591886](https://doi.org/10.5281/zenodo.24591886) |
 | [Workers' comp requirements](https://github.com/zylarai/us-state-workers-comp) | 51 | [10.5281/zenodo.24531495](https://doi.org/10.5281/zenodo.24531495) |
-| [Workplace posters](https://github.com/zylarai/us-state-workplace-posters) | 51 | see repo |
+| [Workplace posters](https://github.com/zylarai/us-state-workplace-posters) | 51 | [10.5281/zenodo.24531513](https://doi.org/10.5281/zenodo.24531513) |
 
 Documentation: [zylarai.github.io](https://zylarai.github.io). Checked November 2026. Where a fact couldn't be confirmed on an official page, the record says so in `to_confirm` or `unverified`.
 
